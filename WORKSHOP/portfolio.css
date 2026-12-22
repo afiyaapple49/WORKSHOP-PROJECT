@@ -1,0 +1,111 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eaf0f8;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 650px;
+    margin: auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px gray;
+}
+
+h1 {
+    text-align: center;
+    color: #174ea6;
+}
+
+.container > p {
+    text-align: center;
+    color: gray;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+textarea {
+    height: 90px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background-color: #174ea6;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #0b3475;
+}
+
+.resume {
+    display: none;
+    margin-top: 30px;
+    padding: 25px;
+    border: 2px solid #174ea6;
+    border-radius: 10px;
+}
+
+.resume h2, .resume h3 {
+    color: #174ea6;
+}
+
+#resumePhoto {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+    margin: 15px auto;
+}
+
+#resumeName, #resumeEmail {
+    text-align: center;
+}
+
+@media print {
+    body {
+        background: white;
+        padding: 0;
+    }
+
+    .container {
+        box-shadow: none;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    #portfolioForm,
+    .container > h1,
+    .container > p,
+    .resume button {
+        display: none;
+    }
+
+    .resume {
+        display: block !important;
+        border: none;
+    }
+}
